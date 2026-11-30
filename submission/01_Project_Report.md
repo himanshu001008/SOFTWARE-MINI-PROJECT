@@ -3,8 +3,8 @@
 | Field | Value |
 | --- | --- |
 | **Project Title** | PulseLab — University Shared Lab & Instrument Scheduling Platform |
-| **Student Name** | `[Student Name]` |
-| **Roll Number** | `[Roll Number]` |
+| **Student Name** | HIMANSHU KATIYARA |
+| **Roll Number** | 150096725195 |
 | **Cohort** | `[Cohort]` |
 | **Course / Institution** | `[Course / Institution]` |
 | **Report Date** | 2026-11-30 |

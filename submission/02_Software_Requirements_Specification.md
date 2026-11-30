@@ -1,6 +1,6 @@
 # Software Requirements Specification (SRS) — PulseLab
 
-**Student:** `[Student Name]` | **Roll Number:** `[Roll Number]` | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`  
+**Student:** HIMANSHU KATIYARA | **Roll Number:** 150096725195 | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`  
 **Version:** 1.0 (Aligned with implemented `v1.0.0` release)
 
 ---

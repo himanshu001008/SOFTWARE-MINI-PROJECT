@@ -1,7 +1,7 @@
 # PulseLab — University Shared Lab & Instrument Scheduling Platform
 
-**Student:** `[Student Name]`  
-**Roll Number:** `[Roll Number]`  
+**Student:** HIMANSHU KATIYARA  
+**Roll Number:** 150096725195  
 **Cohort:** `[Cohort]`  
 **Course / Institution:** `[Course / Institution]`
 

@@ -1,6 +1,6 @@
 # Test Cases & Verification Report — PulseLab
 
-**Student:** `[Student Name]` | **Roll Number:** `[Roll Number]` | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`  
+**Student:** HIMANSHU KATIYARA | **Roll Number:** 150096725195 | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`  
 **Verification Date:** 2026-11-30  
 **Runtime:** Node.js `v26.10.0`, Google Chrome `158.0.8127.37`
 

@@ -1,6 +1,6 @@
 # Risk Information Sheet / Risk Register — PulseLab
 
-**Student:** `[Student Name]` | **Roll Number:** `[Roll Number]` | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
+**Student:** HIMANSHU KATIYARA | **Roll Number:** 150096725195 | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
 
 ---
 

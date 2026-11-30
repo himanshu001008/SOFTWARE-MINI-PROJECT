@@ -1,6 +1,6 @@
 # COCOMO II Software Cost & Effort Estimate — PulseLab
 
-**Student:** `[Student Name]` | **Roll Number:** `[Roll Number]` | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
+**Student:** HIMANSHU KATIYARA | **Roll Number:** 150096725195 | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
 
 > [!NOTE]
 > The COCOMO II Post-Architecture calculation below is an **estimate** using calibrated industrial constants ($A = 2.94$, $B = 0.91$) paired with the actual measured size of the implemented PulseLab codebase.

@@ -1,6 +1,6 @@
 # Earned Value Analysis (EVA) — PulseLab
 
-**Student:** `[Student Name]` | **Roll Number:** `[Roll Number]` | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
+**Student:** HIMANSHU KATIYARA | **Roll Number:** 150096725195 | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
 
 > [!NOTE]
 > The schedule baseline, effort hours, and illustrative hourly rate below represent an **estimated academic project-tracking example** structured across six weekly sprints for PulseLab. They are not billed commercial figures.

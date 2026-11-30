@@ -1,6 +1,6 @@
 # UML Diagrams — PulseLab
 
-**Student:** `[Student Name]` | **Roll Number:** `[Roll Number]` | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
+**Student:** HIMANSHU KATIYARA | **Roll Number:** 150096725195 | **Cohort:** `[Cohort]` | **Course:** `[Course / Institution]`
 
 All diagrams below match the implemented PulseLab domain model, REST API routes, and service workflows.
 
