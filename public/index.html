@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseLab — University Shared Lab &amp; Instrument Scheduling</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#catalog" class="brand" id="brand-home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="5" fill="#0D7377" />
+            <path d="M5.5 13H8.5L10.5 8L13.5 16L15.5 11.5H18.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>PulseLab</strong>
+          <small>Campus Instrument Grid</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link active" data-route="catalog">Instruments</button>
+        <button type="button" class="nav-link" data-route="bookings">Bookings</button>
+        <button type="button" class="nav-link" data-route="faults">Faults</button>
+        <button type="button" class="nav-link" data-route="operations">Lab Console</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div id="user-pill-container"></div>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer hidden" id="mobile-nav-drawer" aria-label="Mobile navigation">
+      <button type="button" class="nav-link active" data-route="catalog">Instruments</button>
+      <button type="button" class="nav-link" data-route="bookings">Bookings</button>
+      <button type="button" class="nav-link" data-route="faults">Faults</button>
+      <button type="button" class="nav-link" data-route="operations">Lab Console</button>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main" tabindex="-1">
+    <div id="app-root">
+      <div class="loading-panel" role="status">Loading PulseLab workspace...</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>PulseLab</strong> &middot; University Shared Lab &amp; Instrument Scheduling Platform</p>
+      <p class="footer-note">Demo dataset uses fictional campus profiles &amp; instruments for academic evaluation.</p>
+    </div>
+  </footer>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-title">Dialog</h2>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="Close dialog">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
